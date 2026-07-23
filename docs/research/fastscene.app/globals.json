@@ -1,0 +1,372 @@
+{
+  "url": "https://www.fastscene.app/vi",
+  "title": "FastScene — Biến kịch bản thành video dọc · FastScene",
+  "lang": "vi",
+  "metas": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "property": null,
+      "content": ""
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Tạo video dọc hoàn chỉnh từ kịch bản, hình ảnh và giọng đọc. Dùng thử 3 video miễn phí, sau đó mở khóa FastScene Pro một năm với giá 499.000đ."
+    },
+    {
+      "name": "application-name",
+      "property": null,
+      "content": "FastScene"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "FastScene — Biến kịch bản thành video dọc"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Viết, sửa, render và đăng video dọc trong một quy trình chạy cục bộ."
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://www.fastscene.app/og.jpg"
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": null,
+      "property": "og:image:alt",
+      "content": "Studio làm video dọc FastScene"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "FastScene — Biến kịch bản thành video dọc"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "Viết, sửa, render và đăng video dọc trong một quy trình chạy cục bộ."
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://www.fastscene.app/og.jpg"
+    }
+  ],
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "https://www.fastscene.app/fastscene-logo-v2.png",
+      "sizes": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.fastscene.app/fastscene-logo-v2.png",
+      "sizes": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.fastscene.app/fastscene-logo-v2.png",
+      "sizes": ""
+    }
+  ],
+  "stylesheets": [
+    "https://www.fastscene.app/_next/static/chunks/08r-w09d9ona7.css"
+  ],
+  "fontLinks": [],
+  "fonts": [
+    "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "\"Geist Mono\", \"Geist Mono Fallback\", monospace",
+    "\"Iowan Old Style\", Baskerville, Georgia, \"Times New Roman\", serif",
+    "\"Times New Roman\"",
+    "Geist, \"Geist Fallback\", sans-serif"
+  ],
+  "topColors": [
+    [
+      "rgb(21, 21, 18)",
+      400
+    ],
+    [
+      "rgb(0, 0, 0)",
+      92
+    ],
+    [
+      "rgb(255, 253, 247)",
+      65
+    ],
+    [
+      "rgb(162, 255, 79)",
+      60
+    ],
+    [
+      "rgb(104, 102, 95)",
+      42
+    ],
+    [
+      "rgb(197, 206, 201)",
+      28
+    ],
+    [
+      "rgb(109, 105, 97)",
+      23
+    ],
+    [
+      "rgb(79, 76, 70)",
+      20
+    ],
+    [
+      "rgb(16, 23, 19)",
+      17
+    ],
+    [
+      "rgb(217, 54, 18)",
+      16
+    ],
+    [
+      "rgb(209, 218, 213)",
+      12
+    ],
+    [
+      "rgb(255, 79, 36)",
+      10
+    ],
+    [
+      "rgb(71, 69, 63)",
+      8
+    ],
+    [
+      "rgb(170, 183, 177)",
+      6
+    ],
+    [
+      "rgb(211, 220, 215)",
+      6
+    ],
+    [
+      "rgba(246, 242, 232, 0.16)",
+      5
+    ],
+    [
+      "rgb(23, 33, 27)",
+      5
+    ],
+    [
+      "rgb(184, 194, 189)",
+      4
+    ],
+    [
+      "rgba(255, 253, 247, 0.56)",
+      4
+    ],
+    [
+      "rgb(85, 81, 73)",
+      4
+    ],
+    [
+      "rgb(119, 115, 106)",
+      4
+    ],
+    [
+      "rgb(143, 160, 152)",
+      4
+    ],
+    [
+      "rgb(147, 162, 155)",
+      4
+    ],
+    [
+      "rgb(242, 238, 228)",
+      2
+    ],
+    [
+      "rgba(21, 21, 18, 0.16)",
+      2
+    ],
+    [
+      "rgb(8, 12, 10)",
+      2
+    ],
+    [
+      "rgba(255, 253, 247, 0.48)",
+      2
+    ],
+    [
+      "rgb(77, 41, 31)",
+      2
+    ],
+    [
+      "rgb(105, 103, 95)",
+      2
+    ],
+    [
+      "rgb(201, 210, 205)",
+      2
+    ],
+    [
+      "rgb(111, 107, 99)",
+      2
+    ],
+    [
+      "rgb(140, 155, 148)",
+      2
+    ],
+    [
+      "rgb(38, 51, 44)",
+      1
+    ],
+    [
+      "rgb(255, 102, 84)",
+      1
+    ],
+    [
+      "rgb(255, 195, 68)",
+      1
+    ],
+    [
+      "rgb(95, 211, 111)",
+      1
+    ],
+    [
+      "rgba(255, 255, 255, 0.08)",
+      1
+    ],
+    [
+      "rgba(162, 255, 79, 0.28)",
+      1
+    ],
+    [
+      "rgba(255, 79, 36, 0.3)",
+      1
+    ],
+    [
+      "rgba(255, 253, 247, 0.6)",
+      1
+    ]
+  ],
+  "images": [
+    {
+      "src": "https://www.fastscene.app/fastscene-logo-v2.png",
+      "alt": "",
+      "w": 1024,
+      "h": 1024,
+      "cls": "",
+      "parentCls": "brand",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://www.fastscene.app/fastscene-preview-vi.png",
+      "alt": "Editor FastScene tiếng Việt hiển thị project demo ở câu đầu tiên",
+      "w": 2932,
+      "h": 1846,
+      "cls": "",
+      "parentCls": "editor-frame",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://www.fastscene.app/fastscene-preview-vi.png",
+      "alt": "Giao diện Editor FastScene bằng tiếng Việt ở câu đầu tiên",
+      "w": 2932,
+      "h": 1846,
+      "cls": "",
+      "parentCls": "proof-editor-card",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://www.fastscene.app/fastscene-dashboard-vi.png",
+      "alt": "Dashboard dự án FastScene bằng tiếng Việt",
+      "w": 2938,
+      "h": 1848,
+      "cls": "",
+      "parentCls": "proof-dashboard-card",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://www.fastscene.app/fastscene-logo-v2.png",
+      "alt": "",
+      "w": 1024,
+      "h": 1024,
+      "cls": "",
+      "parentCls": "engine-core",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://www.fastscene.app/presenter.png",
+      "alt": "",
+      "w": 380,
+      "h": 780,
+      "cls": "final-presenter",
+      "parentCls": "shell final-cta",
+      "pos": "absolute",
+      "z": "auto"
+    },
+    {
+      "src": "https://www.fastscene.app/fastscene-logo-v2.png",
+      "alt": "",
+      "w": 1024,
+      "h": 1024,
+      "cls": "",
+      "parentCls": "brand",
+      "pos": "static",
+      "z": "auto"
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://www.fastscene.app/fastscene-demo-vi.mp4",
+      "poster": "https://www.fastscene.app/fastscene-demo-vi-poster.jpg",
+      "autoplay": false,
+      "loop": false,
+      "muted": false
+    },
+    {
+      "src": "https://media.fastscene.app/web/vi/tutorial/fastscene-guide-vi-v1.mp4",
+      "poster": "https://media.fastscene.app/web/vi/tutorial/fastscene-guide-vi-v1.jpg",
+      "autoplay": false,
+      "loop": false,
+      "muted": false
+    }
+  ],
+  "bgImages": [],
+  "svgCount": 8,
+  "scriptSrcs": [
+    "https://www.fastscene.app/_next/static/chunks/0t~~m8nvko~pb.js",
+    "https://www.fastscene.app/_next/static/chunks/0v9dt3-hlktpk.js",
+    "https://www.fastscene.app/_next/static/chunks/10ps847iauksh.js",
+    "https://www.fastscene.app/_next/static/chunks/turbopack-10sqrmopdydx2.js",
+    "https://www.fastscene.app/_next/static/chunks/09x_duu65lyh9.js",
+    "https://www.fastscene.app/_next/static/chunks/0wa5n_8~m2d2t.js",
+    "https://www.fastscene.app/_next/static/chunks/04ymuk5eaezub.js",
+    "https://www.fastscene.app/_next/static/chunks/16j~lwf1dhp5p.js",
+    "https://www.fastscene.app/_next/static/chunks/03~yq9q893hmn.js",
+    "https://www.fastscene.app/f36b6e3f627a7310/script.js",
+    "https://www.fastscene.app/_next/static/chunks/0at0834ac5-jx.js"
+  ],
+  "hasLenis": false,
+  "bodyText": "FastScene\nSản phẩm\nCách hoạt động\nBảng giá\nHỏi đáp\nDùng thử\n\nVIDEO DỌC CHẠY CỤC BỘ\n\nTạo video so sánh\nchỉ với vài click.\n\nFastScene ghép kịch bản, hình ảnh, giọng đọc, nhân vật, phụ đề và âm thanh thành video hoàn chỉnh—ngay trên máy của bạn.\n\nTạo 3 video miễn phí\n→\n▶\nXem cách hoạt động\n\nKhông cần thẻ · macOS & Windows · Dữ liệu nằm trên máy\n\n01\nFASTSCENE STUDIO\nSẴN SÀNG RENDER\nCC\nPhụ đề đã khớp\nVOICE-SYNCED\n9:16\n1080 × 1920\nRender video\nCHẠY CỤC BỘ\nDự án của bạn được giữ ngay trên máy.\nMỘT QUY TRÌNH\nViết, sửa, render và đăng ở cùng một nơi.\nSINH RA CHO 9:16\nLàm video dọc mà không vật lộn với timeline.\n\nLÀM BẰNG ỨNG DỤNG THẬT\n\nChỉ cần kịch bản và vài ảnh so sánh là sẵn sàng ra video.\n\nThêm kịch bản, đưa vào vài ảnh trước–sau rồi để FastScene ghép nhân vật, phụ đề, nhịp, âm thanh và render ngay trên máy.\n\nFASTSCENE EDITOR · TIẾNG VIỆT\n01\nVIDEO ĐÃ RENDER · 19 GIÂY\n02\nDASHBOARD DỰ ÁN · TIẾNG VIỆT\n03\nVIDEO HƯỚNG DẪN SỬ DỤNG FASTSCENE\n04\n\nĐƯỜNG NGẮN HƠN ĐỂ ĐĂNG VIDEO\n\nĐủ mọi thứ video cần. Không còn việc vụn vặt.\n\nTạo video ngắn đều đặn mà không phải chuyển qua lại giữa năm công cụ khác nhau.\n\n01\nDựng theo kịch bản\n\nDán kịch bản và định hình từng cảnh theo đúng điều bạn muốn kể.\n\n02\nPhụ đề khớp giọng\n\nĐồng bộ phụ đề với giọng đọc để từng câu đều dễ theo dõi.\n\n03\nNhân vật trình bày\n\nDùng nhân vật có sẵn hoặc mở khóa thư viện nhân vật riêng với bản Pro.\n\n04\nÂm thanh đúng nhịp\n\nThêm chuyển cảnh, xuất hiện và điểm nhấn mà không cần săn từng file âm thanh.\n\n05\nĐúng brand của bạn\n\nBản Pro cho phép dùng logo, tên thương hiệu riêng hoặc xuất video sạch.\n\n06\nĐăng từ một nơi\n\nChuẩn bị và đưa video hoàn chỉnh lên YouTube hoặc Facebook.\n\nCÁCH HOẠT ĐỘNG\n\nBa bước từ một ý tưởng đến video hoàn chỉnh.\n01\nĐưa câu chuyện vào\n\nDán kịch bản, thêm hình ảnh rồi chọn hoặc tạo giọng đọc.\n\n02\nChỉnh cho ra chất riêng\n\nChọn nhân vật, phụ đề, nhịp đọc, âm thanh và nội dung so sánh.\n\n03\nRender và đăng\n\nXuất video 9:16 hoàn chỉnh, sẵn sàng cho Shorts, Reels hoặc TikTok.\n\nMỘT CÁCH LÀM KHÁC\n\nEngine chạy cục bộ. Ý tưởng vẫn thuộc về bạn.\n\nFastScene chỉ cài engine video một lần, sau đó xử lý phần nặng ngay trên máy. Dự án và file nguồn không bị đưa lên một trình sửa video đám mây.\n\n✓\nBộ cài ban đầu nhẹ\n✓\nEngine tải sau khi cài\n✓\nCó thể làm việc offline sau khi cài xong\nLOCAL\nVIDEO ENGINE\nPY\nFF\nAI\n\nMỘT MỨC GIÁ RÕ RÀNG\n\nDùng thử trước. Chọn gói tháng linh hoạt hoặc tiết kiệm hơn với gói năm.\nFastScene Dùng thử\n\nMiễn phí\nKhông giới hạn số ngày\n\n✓\n3 lần xuất video thành công\n✓\nCó logo FastScene\n✓\nDùng nhân vật có sẵn\n✓\nChưa thêm được nhân vật riêng\nTải bản dùng thử\nFastScene Pro · Theo tháng\n\n99.000đ\n30 ngày · thanh toán một lần\n\n✓\nXuất video không giới hạn\n✓\nGỡ logo FastScene\n✓\nDùng logo và brand riêng\n✓\nThêm nhân vật của bạn\n✓\nDùng trên 1 thiết bị\n✓\nNhận cập nhật trong thời hạn\nChọn gói tháng\nTIẾT KIỆM 58%\nFastScene Pro · Theo năm\n\n999.000đ\n499.000đ\n12 tháng · thanh toán một lần\n\n✓\nXuất video không giới hạn\n✓\nGỡ logo FastScene\n✓\nDùng logo và brand riêng\n✓\nThêm nhân vật của bạn\n✓\nDùng trên 1 thiết bị\n✓\nNhận cập nhật trong thời hạn\nMua ngay\n\nKhi gói hết hạn, bạn chủ động gia hạn ngay trong FastScene. Chi phí dịch vụ giọng đọc bên thứ ba, nếu có, được tính riêng.\n\nBẢN BETA RIÊNG TƯ\n\nTải nhẹ. Làm video lớn.\n\nTải bộ cài FastScene gọn nhẹ. Bạn đăng nhập ngay trong ứng dụng, sau đó app tự tải engine video cục bộ một lần.\n\n⌘\nFastScene cho macOS\n\nApple Silicon & Intel · macOS 12 trở lên\n\nTẢI BẢN MACOS\n↓\n⊞\nFastScene cho Windows\n\n64-bit · Windows 10 trở lên\n\nTẢI BẢN WINDOWS\n↓\n\nKhông cần đăng nhập trên web. FastScene sẽ xác thực tài khoản an toàn ngay trong ứng dụng.\n\nĐIỀU CẦN BIẾT\n\nMột vài câu hỏi trước lần render đầu tiên.\nĐiều gì xảy ra sau 3 lượt dùng thử?\n+\nFastScene có tải dự án của tôi lên mạng không?\n+\nTôi có thể gỡ logo FastScene không?\n+\nTôi có thể thêm nhân vật riêng không?\n+\nGói có tự gia hạn không?\n+\nGiá này có bao gồm ElevenLabs không?\n+\n\nVIDEO TIẾP THEO GẦN HƠN BẠN NGHĨ\n\nBạn viết câu chuyện. FastScene ráp thành từng cảnh.\nBắt đầu với 3 video miễn phí\n→\nFastScene\n\nCông cụ làm video dọc chạy cục bộ cho người kể chuyện tập trung.\n\n🇻🇳\nEnglish\nTiếng Việt\nĐiều khoản\nQuyền riêng tư\nZalo Group\nLiên hệ qua Messenger\n↗\n\n© 2026 FastScene"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "i": 0,
+    "tag": "nav",
+    "cls": "nav shell",
+    "id": "",
+    "h": 80,
+    "text": "FastScene | Sản phẩm | Cách hoạt động | Bảng giá | Hỏi đáp | Dùng thử",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 1,
+    "tag": "header",
+    "cls": "hero shell",
+    "id": "top",
+    "h": 760,
+    "text": "VIDEO DỌC CHẠY CỤC BỘ | Tạo video so sánh | chỉ với vài click. | FastScene ghép kịch bản, hình ảnh, giọng đọc, nhân vật, phụ đề và âm thanh thành video hoàn chỉnh—n",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 2,
+    "tag": "section",
+    "cls": "trust-bar shell",
+    "id": "",
+    "h": 150,
+    "text": "CHẠY CỤC BỘ | Dự án của bạn được giữ ngay trên máy. | MỘT QUY TRÌNH | Viết, sửa, render và đăng ở cùng một nơi. | SINH RA CHO 9:16 | Làm video dọc mà không vật lộn với ti",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 3,
+    "tag": "section",
+    "cls": "section shell proof-section",
+    "id": "",
+    "h": 2604,
+    "text": "LÀM BẰNG ỨNG DỤNG THẬT | Chỉ cần kịch bản và vài ảnh so sánh là sẵn sàng ra video. | Thêm kịch bản, đưa vào vài ảnh trước–sau rồi để FastScene ghép nhân vật, phụ ",
+    "imgs": 2,
+    "svgs": 0
+  },
+  {
+    "i": 4,
+    "tag": "section",
+    "cls": "section shell features-section",
+    "id": "",
+    "h": 1076,
+    "text": "ĐƯỜNG NGẮN HƠN ĐỂ ĐĂNG VIDEO | Đủ mọi thứ video cần. Không còn việc vụn vặt. | Tạo video ngắn đều đặn mà không phải chuyển qua lại giữa năm công cụ khác nhau. | 01",
+    "imgs": 0,
+    "svgs": 6
+  },
+  {
+    "i": 5,
+    "tag": "section",
+    "cls": "section shell workflow-section",
+    "id": "workflow",
+    "h": 752,
+    "text": "CÁCH HOẠT ĐỘNG | Ba bước từ một ý tưởng đến video hoàn chỉnh. | 01 | Đưa câu chuyện vào | Dán kịch bản, thêm hình ảnh rồi chọn hoặc tạo giọng đọc. | 02 | Chỉnh cho ra ch",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 6,
+    "tag": "section",
+    "cls": "local-section",
+    "id": "",
+    "h": 723,
+    "text": "MỘT CÁCH LÀM KHÁC | Engine chạy cục bộ. Ý tưởng vẫn thuộc về bạn. | FastScene chỉ cài engine video một lần, sau đó xử lý phần nặng ngay trên máy. Dự án và file ng",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 7,
+    "tag": "section",
+    "cls": "section shell pricing-section",
+    "id": "pricing",
+    "h": 1145,
+    "text": "MỘT MỨC GIÁ RÕ RÀNG | Dùng thử trước. Chọn gói tháng linh hoạt hoặc tiết kiệm hơn với gói năm. | FastScene Dùng thử | Miễn phí | Không giới hạn số ngày | ✓ | 3 lần xuất ",
+    "imgs": 0,
+    "svgs": 2
+  },
+  {
+    "i": 8,
+    "tag": "section",
+    "cls": "section shell download-section",
+    "id": "download",
+    "h": 459,
+    "text": "BẢN BETA RIÊNG TƯ | Tải nhẹ. Làm video lớn. | Tải bộ cài FastScene gọn nhẹ. Bạn đăng nhập ngay trong ứng dụng, sau đó app tự tải engine video cục bộ một lần. | ⌘ | F",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 9,
+    "tag": "section",
+    "cls": "section shell faq-section",
+    "id": "faq",
+    "h": 736,
+    "text": "ĐIỀU CẦN BIẾT | Một vài câu hỏi trước lần render đầu tiên. | Điều gì xảy ra sau 3 lượt dùng thử? | + | FastScene có tải dự án của tôi lên mạng không? | + | Tôi có thể gỡ l",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 10,
+    "tag": "section",
+    "cls": "shell final-cta",
+    "id": "",
+    "h": 497,
+    "text": "VIDEO TIẾP THEO GẦN HƠN BẠN NGHĨ | Bạn viết câu chuyện. FastScene ráp thành từng cảnh. | Bắt đầu với 3 video miễn phí | →",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 11,
+    "tag": "footer",
+    "cls": "footer shell",
+    "id": "site-footer",
+    "h": 175,
+    "text": "FastScene | Công cụ làm video dọc chạy cục bộ cho người kể chuyện tập trung. | 🇻🇳 | English | Tiếng Việt | Điều khoản | Quyền riêng tư | Zalo Group | Liên hệ qua Messenger | ",
+    "imgs": 1,
+    "svgs": 0
+  }
+]

@@ -1,0 +1,16 @@
+# Lean clone-tools container: Node 24 + Chromium (via Playwright) only.
+# Much smaller than the full mcr.microsoft.com/playwright image (which bundles 3 browsers).
+FROM node:24-bookworm-slim
+
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+ENV DEBIAN_FRONTEND=noninteractive
+
+WORKDIR /opt/pw
+# Install Chromium + its OS deps once, at build time.
+RUN npm init -y >/dev/null 2>&1 \
+ && npm i playwright@latest \
+ && npx playwright install --with-deps chromium \
+ && node -e "console.log(require('playwright/package.json').version)" > /pw-version.txt
+
+WORKDIR /app
+CMD ["sleep", "infinity"]

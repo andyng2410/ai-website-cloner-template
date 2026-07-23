@@ -1,0 +1,162 @@
+[
+  {
+    "i": 0,
+    "tag": "section",
+    "cls": "hero",
+    "id": "",
+    "h": 702,
+    "text": "Escbase Template | Template viral + Web UI render tự động | Tạo Video Viral | Chỉ Trong 10 Phút | Template tạo video với AI gồm các scene đã được tối ưu sẵn: hook giật",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 1,
+    "tag": "section",
+    "cls": "preview",
+    "id": "xem-truoc",
+    "h": 1282,
+    "text": "Xem Demo | Video mẫu được tạo từ template chỉ trong vài phút với sự hỗ trợ của AI. | Template 3 | Template 2 | Template 1 | PREVIEW TEMPLATE 1/2 | Giao diện preview cơ bả",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 2,
+    "tag": "section",
+    "cls": "update-showcase",
+    "id": "template3-update",
+    "h": 2577,
+    "text": "ESCBASE TEMPLATE 3 — 83.V5.86 | Bản 83.v5.86 có gì mới? | Preview Editor đẹp hơn, render giọng ElevenLabs qua API và upload YouTube/Facebook từ một nơi. | PREVIEW E",
+    "imgs": 3,
+    "svgs": 0
+  },
+  {
+    "i": 3,
+    "tag": "section",
+    "cls": "features",
+    "id": "tinh-nang",
+    "h": 844,
+    "text": "Tại sao chọn Escbase? | 7 Scene Chuẩn Viral | Cấu trúc đã được test: Hook → Giải thích → Highlight → Luồng ý kiến → Hệ quả → CTA. Tỷ lệ giữ chân cao nhất. | Âm Than",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 4,
+    "tag": "section",
+    "cls": "pricing",
+    "id": "bang-gia",
+    "h": 935,
+    "text": "Mua Ngay Hôm Nay | Chọn phiên bản phù hợp với nhu cầu làm video của bạn. | Template 1 | Bản cơ bản + được nâng cấp | ₫ | 49.000 |  MỤC TIÊU | Bản cơ bản để bắt đầu |  WORKF",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 5,
+    "tag": "section",
+    "cls": "faq",
+    "id": "faq",
+    "h": 669,
+    "text": "Câu hỏi thường gặp | Tôi không biết code thì dùng được không? | Đối với việc sử dụng Template 1 hoặc Template 2? | Ngoài Antigravity thì dùng coding agent khác được k",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 6,
+    "tag": "section",
+    "cls": "contact",
+    "id": "",
+    "h": 277,
+    "text": "Cần hỗ trợ? | Mình hỗ trợ nhanh qua Messenger. Nhắn tin là được giải đáp ngay! | Nhắn tin Messenger",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 7,
+    "tag": "footer",
+    "cls": "footer",
+    "id": "site-footer",
+    "h": 263,
+    "text": "Escbase | Template tạo video viral với AI. Tạo bởi Escbase. | 🇻🇳 | Tiếng Việt | English | Tính năng | FAQ | Affiliate | Điều khoản | Chính sách | @Escbase. All rights reserved",
+    "imgs": 1,
+    "svgs": 0
+  },
+  {
+    "i": 8,
+    "tag": "div",
+    "cls": "loading-overlay",
+    "id": "loadingOverlay",
+    "h": 0,
+    "text": " |      |     Đang tạo link thanh toán... |   ",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 9,
+    "tag": "script",
+    "cls": "",
+    "id": "",
+    "h": 0,
+    "text": "",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 10,
+    "tag": "script",
+    "cls": "",
+    "id": "",
+    "h": 0,
+    "text": " |     import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/dist/index.mjs'; |     inject(); |   ",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 11,
+    "tag": "script",
+    "cls": "",
+    "id": "",
+    "h": 0,
+    "text": " |     window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); }; |   ",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 12,
+    "tag": "script",
+    "cls": "",
+    "id": "",
+    "h": 0,
+    "text": "",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 13,
+    "tag": "script",
+    "cls": "",
+    "id": "",
+    "h": 0,
+    "text": "(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a1fca7c3",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 14,
+    "tag": "iframe",
+    "cls": "",
+    "id": "",
+    "h": 1,
+    "text": "",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 15,
+    "tag": "script",
+    "cls": "",
+    "id": "",
+    "h": 0,
+    "text": "",
+    "imgs": 0,
+    "svgs": 0
+  }
+]

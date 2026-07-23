@@ -1,9 +1,23 @@
+import { Hero } from "@/components/Hero";
+import { DemoPreview } from "@/components/DemoPreview";
+import { UpdateShowcase } from "@/components/UpdateShowcase";
+import { Features } from "@/components/Features";
+import { Pricing } from "@/components/Pricing";
+import { Faq } from "@/components/Faq";
+import { Contact } from "@/components/Contact";
+import { SiteFooter } from "@/components/SiteFooter";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <>
+      <Hero />
+      <DemoPreview />
+      <UpdateShowcase />
+      <Features />
+      <Pricing />
+      <Faq />
+      <Contact />
+      <SiteFooter />
+    </>
   );
 }

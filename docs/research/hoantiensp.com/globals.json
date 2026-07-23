@@ -1,0 +1,411 @@
+{
+  "url": "https://hoantiensp.com/",
+  "title": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE",
+  "lang": "vi",
+  "metas": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "csrf-token",
+      "property": null,
+      "content": "sNHaGDwLXqwSbYShSch6X5kaGqxJ9vHCe2HVUMid"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#ee4d2d"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Hoàn tiền Shopee - Nền tảng Cashback hàng đầu giúp người dùng nhận hoàn tiền khi mua sắm trên Shopee, Tiktok Shop. Theo dõi đơn hàng, nhận hoa hồng hoàn tiền minh bạch và tối ưu chi phí mua sắm trực tuyến."
+    },
+    {
+      "name": "apple-mobile-web-app-capable",
+      "property": null,
+      "content": "yes"
+    },
+    {
+      "name": "apple-mobile-web-app-status-bar-style",
+      "property": null,
+      "content": "default"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "property": null,
+      "content": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Hoàn tiền Shopee - Nền tảng Cashback hàng đầu giúp người dùng nhận hoàn tiền khi mua sắm trên Shopee, Tiktok Shop. Theo dõi đơn hàng, nhận hoa hồng hoàn tiền minh bạch và tối ưu chi phí mua sắm trực tuyến."
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://hoantiensp.com"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://hoantiensp.com/uploads/settings/1780506255_og_image_file.png"
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE"
+    },
+    {
+      "name": null,
+      "property": "og:locale",
+      "content": "vi_VN"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "Hoàn tiền Shopee - Nền tảng Cashback hàng đầu giúp người dùng nhận hoàn tiền khi mua sắm trên Shopee, Tiktok Shop. Theo dõi đơn hàng, nhận hoa hồng hoàn tiền minh bạch và tối ưu chi phí mua sắm trực tuyến."
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://hoantiensp.com/uploads/settings/1780506255_og_image_file.png"
+    }
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://hoantiensp.com/uploads/settings/1781508805_favicon_file.ico",
+      "sizes": ""
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "https://hoantiensp.com/uploads/settings/1781508805_favicon_file.ico",
+      "sizes": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://hoantiensp.com/uploads/settings/1781508805_favicon_file.ico",
+      "sizes": ""
+    },
+    {
+      "rel": "manifest",
+      "href": "https://hoantiensp.com/manifest.json?v=1.0.4",
+      "sizes": ""
+    }
+  ],
+  "stylesheets": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "https://hoantiensp.com/vendor/nprogress/nprogress.min.css",
+    "https://hoantiensp.com/css/app-custom.css?v=1784777801",
+    "https://hoantiensp.com/css/bubbles.css",
+    "https://hoantiensp.com/css/darkmode.css",
+    "https://hoantiensp.com/vendor/notyf/notyf.min.css"
+  ],
+  "fontLinks": [
+    "https://fonts.googleapis.com/",
+    "https://fonts.gstatic.com/",
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+  ],
+  "fonts": [
+    "Inter, sans-serif",
+    "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+    "Arial, sans-serif"
+  ],
+  "topColors": [
+    [
+      "rgb(229, 231, 235)",
+      1017
+    ],
+    [
+      "rgb(31, 41, 55)",
+      252
+    ],
+    [
+      "rgb(255, 255, 255)",
+      208
+    ],
+    [
+      "rgb(238, 77, 45)",
+      139
+    ],
+    [
+      "rgb(156, 163, 175)",
+      97
+    ],
+    [
+      "rgb(107, 114, 128)",
+      80
+    ],
+    [
+      "rgb(148, 163, 184)",
+      70
+    ],
+    [
+      "rgb(55, 65, 81)",
+      60
+    ],
+    [
+      "rgb(0, 0, 0)",
+      51
+    ],
+    [
+      "rgb(243, 244, 246)",
+      44
+    ],
+    [
+      "rgb(75, 85, 99)",
+      29
+    ],
+    [
+      "rgb(209, 213, 219)",
+      28
+    ],
+    [
+      "rgb(17, 24, 39)",
+      25
+    ],
+    [
+      "rgb(255, 237, 213)",
+      21
+    ],
+    [
+      "rgb(71, 85, 105)",
+      20
+    ],
+    [
+      "rgb(203, 213, 225)",
+      19
+    ],
+    [
+      "rgb(255, 247, 237)",
+      18
+    ],
+    [
+      "rgb(245, 158, 11)",
+      17
+    ],
+    [
+      "rgb(100, 116, 139)",
+      17
+    ],
+    [
+      "rgb(250, 204, 21)",
+      16
+    ],
+    [
+      "rgb(59, 130, 246)",
+      15
+    ],
+    [
+      "rgba(238, 77, 45, 0.08)",
+      10
+    ],
+    [
+      "rgba(238, 77, 45, 0.28)",
+      10
+    ],
+    [
+      "rgb(194, 199, 206)",
+      10
+    ],
+    [
+      "rgba(249, 250, 251, 0.5)",
+      7
+    ],
+    [
+      "rgba(238, 77, 45, 0.1)",
+      6
+    ],
+    [
+      "rgba(255, 255, 255, 0.2)",
+      6
+    ],
+    [
+      "rgb(249, 85, 34)",
+      6
+    ],
+    [
+      "rgba(255, 247, 237, 0.8)",
+      6
+    ],
+    [
+      "rgb(15, 23, 42)",
+      6
+    ],
+    [
+      "rgba(249, 250, 251, 0.8)",
+      5
+    ],
+    [
+      "rgba(255, 237, 213, 0.5)",
+      5
+    ],
+    [
+      "rgb(234, 88, 12)",
+      5
+    ],
+    [
+      "rgb(22, 163, 74)",
+      5
+    ],
+    [
+      "rgb(37, 99, 235)",
+      5
+    ],
+    [
+      "rgb(147, 51, 234)",
+      5
+    ],
+    [
+      "rgb(30, 41, 59)",
+      5
+    ],
+    [
+      "rgba(255, 255, 255, 0.8)",
+      5
+    ],
+    [
+      "rgb(249, 250, 251)",
+      4
+    ],
+    [
+      "rgba(243, 244, 246, 0.8)",
+      4
+    ]
+  ],
+  "images": [
+    {
+      "src": "https://hoantiensp.com/uploads/images/logo.png",
+      "alt": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE",
+      "w": 1133,
+      "h": 303,
+      "cls": "h-10 sm:h-12 w-auto object-contain dark:hidden",
+      "parentCls": "flex items-center gap-2",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/images/logo%20dark.png",
+      "alt": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE",
+      "w": 1280,
+      "h": 339,
+      "cls": "h-10 sm:h-12 w-auto object-contain hidden dark:block",
+      "parentCls": "flex items-center gap-2",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/images/hdsd%20hoantiensp.png",
+      "alt": "Video Poster",
+      "w": 1536,
+      "h": 1024,
+      "cls": "w-full h-full object-contain bg-slate-950 rounded-3xl transition-transform durat",
+      "parentCls": "absolute inset-0 z-20 cursor-pointer group",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/images/logo%20dark.png",
+      "alt": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE",
+      "w": 1280,
+      "h": 339,
+      "cls": "h-10 w-auto object-contain",
+      "parentCls": "flex items-center gap-2 text-white",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/images/logo%20dark.png",
+      "alt": "HOANTIENSP.COM - HOÀN TIỀN KHI MUA HÀNG TẠI SHOPEE",
+      "w": 1280,
+      "h": 339,
+      "cls": "h-9 w-auto object-contain",
+      "parentCls": "flex items-center gap-2 text-white",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/flags/vi.png",
+      "alt": "",
+      "w": 80,
+      "h": 53,
+      "cls": "w-4 h-2.5 object-cover rounded shadow-sm",
+      "parentCls": "flex items-center gap-1.5 px-2.5 py-1 rounded bg-slate-900 hover:bg-slate-800 te",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/flags/vi.png",
+      "alt": "",
+      "w": 80,
+      "h": 53,
+      "cls": "w-4 h-2.5 object-cover rounded shadow-sm",
+      "parentCls": "flex items-center gap-2 px-3 py-1.5 text-[11px] font-semibold text-slate-400 hov",
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "src": "https://hoantiensp.com/uploads/flags/en.png",
+      "alt": "",
+      "w": 80,
+      "h": 40,
+      "cls": "w-4 h-2.5 object-cover rounded shadow-sm",
+      "parentCls": "flex items-center gap-2 px-3 py-1.5 text-[11px] font-semibold text-slate-400 hov",
+      "pos": "static",
+      "z": "auto"
+    }
+  ],
+  "videos": [],
+  "bgImages": [],
+  "svgCount": 120,
+  "scriptSrcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-NJ9JSF1S5K",
+    "https://hoantiensp.com/vendor/tailwindcss/tailwind.min.js",
+    "https://hoantiensp.com/vendor/alpinejs/collapse.min.js",
+    "https://hoantiensp.com/vendor/alpinejs/alpine.min.js",
+    "https://hoantiensp.com/vendor/axios/axios.min.js",
+    "https://hoantiensp.com/vendor/lucide/lucide.min.js",
+    "https://hoantiensp.com/vendor/nprogress/nprogress.min.js",
+    "https://challenges.cloudflare.com/turnstile/v0/api.js",
+    "https://hoantiensp.com/vendor/notyf/notyf.min.js",
+    "https://hoantiensp.com/js/app-custom.js?v=1.0.4",
+    "https://hoantiensp.com/js/home.js?v=1.0.7",
+    "https://hoantiensp.com/js/search-spotlight-client.js?v=1.0.1",
+    "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+  ],
+  "hasLenis": false,
+  "bodyText": "Trang chủ\nĐơn hàng\nGiới thiệu\nNhiệm vụ\nĐăng nhập\nĐăng ký ngay\nTiền hoàn được chia sẽ một phần từ hoa hồng của sàn\nMua Sắm Shopee, Tiktok Shop\nNhận Lại Tiền Hoàn Dễ Dàng\n\nDán link sản phẩm bất kỳ từ Shopee hoặc TikTok Shop để lấy link mua hàng, mở link mua hàng được hệ thống tạo sau đó mua hàng như bình thường, tiền hoàn sẽ được cộng vào ví từ 3 - 7 ngày tính từ lúc đơn hàng được giao thành công!\n\nNỀN TẢNG HỖ TRỢ:\nShopee\nTikTok Shop\nLazada\nLấy Link Hoàn Tiền\nBạn chưa biết cách lấy link?\nLưu ý khi sử dụng\nLộ trình hoàn tiền Shopee\nQuy Trình Nhận Hoàn Tiền Siêu Tốc\n\nHiểu rõ quy trình ghi nhận đơn hàng và thời gian tiền hoàn về tài khoản của bạn.\n\nBƯỚC 1: MUA HÀNG\nNgày mua\nHôm nay\n\nBạn copy link Shopee dán vào hệ thống, nhận link rút gọn và tiến hành đặt mua hàng.\n\nBƯỚC 2: ĐỐI SOÁT\nGhi nhận\nNgày mai\n\nShopee ghi nhận đơn hàng tạm tính và tự động đồng bộ hiển thị trong lịch sử ví của bạn.\n\nBƯỚC 3: THỰC NHẬN\nCó thể rút\n7 ngày\n\nSau khi Shopee đối soát kỳ hoàn thành (khoảng 7 ngày khi nhận hàng), tiền khả dụng sẽ được cộng vào ví và có thể rút ngay.\n\nƯu đãi hot hôm nay\nMã khuyến mãi Shopee\nƯU ĐÃI\n20%\nTối đa 350,000đ\nĐƠN TỪ 200K\nGiảm 20% Đơn Tối Thiểu ₫200K Giảm tối đa ₫350K\nSVIPD0107M200C350\nĐã dùng 10%\nCÒN 8 NGÀY\nToàn Sàn\nSao chép\nƯU ĐÃI\n18%\nTối đa 700,000đ\nĐƠN TỪ 700K\nGiảm 18% Đơn Tối Thiểu ₫700K Giảm tối đa ₫700K\nSVIPD0107M700C700\nĐã dùng 10%\nCÒN 8 NGÀY\nToàn Sàn\nSao chép\nƯU ĐÃI\n18%\nTối đa 350,000đ\nĐƠN TỪ 350K\nGiảm 18% Đơn Tối Thiểu ₫350K Giảm tối đa ₫350K\nSVIPD0107M350C350\nĐã dùng 10%\nCÒN 8 NGÀY\nToàn Sàn\nSao chép\nƯU ĐÃI\n22%\nTối đa 500,000đ\nĐƠN TỪ 50K\nGiảm 22% Đơn Tối Thiểu ₫50K Giảm tối đa ₫500K\nMETAPAR2MARD22750\nĐã dùng 10%\nCÒN 1621 NGÀY\nToàn Sàn\nSao chép\nƯU ĐÃI\n24%\nTối đa 100,000đ\nĐƠN TỪ 150K\nGiảm 24% Đơn Tối Thiểu ₫300K Giảm tối đa ₫150K\nYOUTUBEAPR210105\nĐã dùng 20%\nCÒN 160 NGÀY\nToàn Sàn\nSao chép\nƯU ĐÃI\n22%\nTối đa 2,000,000đ\nĐƠN TỪ 1,250K\nGiảm 22% Đơn Tối Thiểu ₫1500K Giảm tối đa ₫3Tr\nYOUTUBEMAR200108\nĐã dùng 20%\nCÒN 4197 NGÀY\nToàn Sàn\nSao chép\nHướng dẫn nhanh\nCách Nhận Hoàn Tiền Shopee Trong 3 Bước\n\nChỉ mất chưa đầy 1 phút để tối ưu hóa chi phí mua sắm của bạn trên sàn Shopee và bắt đầu tích lũy hoa hồng thụ động.\n\n1\nSao chép link sản phẩm\n\nMở ứng dụng hoặc trang web Shopee, tìm sản phẩm bạn yêu thích rồi sao chép đường dẫn (link) sản phẩm đó.\n\n2\nDán link & Lấy link hoàn tiền\n\nDán link vừa copy vào ô tìm kiếm ở trên đầu trang này để hệ thống phân tích và tạo liên kết rút gọn hoàn tiền của riêng bạn.\n\n3\nMua hàng và nhận tiền hoàn\n\nNhấn vào liên kết rút gọn để đi tới Shopee mua hàng như bình thường. Tiền hoàn sẽ tự động cộng vào ví sau khi giao dịch thành công.\n\nƯu điểm vượt trội\nTại Sao Nên Chọn Nền Tảng Của Chúng Tôi?\n\nMang lại trải nghiệm mua sắm tiết kiệm thông minh nhất cùng nhiều chính sách hấp dẫn bậc nhất thị trường.\n\nTỷ lệ hoàn tiền cao\n\nNhận lại lên đến 85% tổng số tiền hoa hồng mà Shopee chi trả cho mỗi đơn hàng tiếp thị liên kết thành công.\n\nHệ thống 2 tầng MLM\n\nGiới thiệu bạn bè đăng ký và nhận thêm 5% từ F1 cùng 2% từ F2 trên mỗi đơn hoàn tiền của họ, tạo nguồn thu nhập trọn đời.\n\nThanh toán linh hoạt\n\nHỗ trợ rút tiền tự động qua mã QR Ngân hàng (VietQR) hoặc ví điện tử MoMo với hạn mức tối thiểu cực thấp chỉ từ 50,000đ.\n\nGhi nhận đơn tự động\n\nCác đơn hàng Shopee sẽ tự động đồng bộ thời gian thực thông qua API và được hiển thị ngay lập tức trong bảng lịch sử ví.\n\nThông báo hệ thống\n\nCẬP NHẬT MỚI NHẤT\n\nHOT!\n\nMỜI BẠN BÈ NHẬN NGAY 50K + 5% HOA HỒNG CHO MỖI ĐƠN HÀNG TỪ BẠN BÈ CỦA BẠN\n\nTHAM GIA NGAY\n\nSố lượng có hạn, nhanh tay bạn nhé!\n\nTUYỆT VỜI\n\nHoàn tiền Shopee - Nền tảng Cashback hàng đầu giúp người dùng nhận hoàn tiền khi mua sắm trên Shopee, Tiktok Shop. Theo dõi đơn hàng, nhận hoa hồng hoàn tiền minh bạch và tối ưu chi phí mua sắm trực tuyến.\n\nDANH MỤC\nTrang chủ\nHướng dẫn Bot hoàn tiền\nBảng xếp hạng\nMã giảm giá\nNhiệm vụ nhận thưởng\nHỖ TRỢ\nHỗ trợ qua Zalo\nCAM KẾT\nTỷ lệ hoàn tiền cao hàng đầu\nRút tiền nhanh chóng, bảo mật\n\n© 2026 hoantiensp.com. Bảo lưu mọi quyền.\n\nĐiều khoản dịch vụ\nChính sách bảo mật\nVI\nVND"
+}

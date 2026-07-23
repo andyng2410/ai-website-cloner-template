@@ -1,0 +1,22 @@
+[
+  {
+    "i": 0,
+    "tag": "div",
+    "cls": "space-y-12 pb-16",
+    "id": "",
+    "h": 3211,
+    "text": "Tiền hoàn được chia sẽ một phần từ hoa hồng của sàn | Mua Sắm Shopee, Tiktok Shop | Nhận Lại Tiền Hoàn Dễ Dàng | Dán link sản phẩm bất kỳ từ Shopee hoặc TikTok Shop ",
+    "imgs": 1,
+    "svgs": 43
+  },
+  {
+    "i": 1,
+    "tag": "div",
+    "cls": "fixed inset-0 z-[999] !mt-0 !space-y-0 flex items-center justify-center p-4 bg-black/60 backdrop-blur-md",
+    "id": "",
+    "h": 900,
+    "text": "Thông báo hệ thống | CẬP NHẬT MỚI NHẤT | HOT! | MỜI BẠN BÈ NHẬN NGAY 50K + 5% HOA HỒNG CHO MỖI ĐƠN HÀNG TỪ BẠN BÈ CỦA BẠN | THAM GIA NGAY | Số lượng có hạn, nhanh ta",
+    "imgs": 0,
+    "svgs": 3
+  }
+]

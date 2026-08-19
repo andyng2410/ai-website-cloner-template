@@ -7,6 +7,7 @@ const ogDescription =
   "Tải video không logo & Lồng tiếng AI tiếng Việt siêu tốc. Đăng ký ngay hôm nay để nhận 10.000đ trải nghiệm miễn phí!";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://taivideonhanh.com"),
   title: siteTitle,
   description:
     "Nền tảng Tải video Douyin/TikTok/Xiaohongshu không logo và Lồng tiếng AI tiếng Việt tự động 30s. Giải pháp xây kênh bán hàng & Affiliate siêu nhanh, tiện, rẻ.",

@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Clone research artifacts and tooling — not app source.
+    "docs/**",
+    "mirror/**",
+    "scripts/**",
   ]),
 ]);
 

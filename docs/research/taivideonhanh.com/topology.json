@@ -1,0 +1,32 @@
+[
+  {
+    "i": 0,
+    "tag": "h1",
+    "cls": "text-4xl sm:text-5xl md:text-6xl lg:text-[4.2rem] font-extrabold text-[#2d2218] max-w-4xl leading-[1.1] mb-6 tracking-ti",
+    "id": "",
+    "h": 222,
+    "text": "Nền Tảng Tải & Lồng Tiếng Xây Kênh | Nhanh – Tiện – Rẻ!",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 1,
+    "tag": "p",
+    "cls": "text-base sm:text-lg md:text-xl text-[#6b5a4b] max-w-2xl font-medium mb-10 z-10 px-4",
+    "id": "",
+    "h": 84,
+    "text": "Tải video chất lượng cao không logo miễn phí. Trí tuệ nhân tạo tự động dịch và lồng tiếng Việt chuẩn xác, cực nhanh, cực rẻ giúp bạn sáng tạo nội dung và xây kê",
+    "imgs": 0,
+    "svgs": 0
+  },
+  {
+    "i": 2,
+    "tag": "form",
+    "cls": "w-full max-w-2xl relative z-10",
+    "id": "",
+    "h": 108,
+    "text": "🔗 | Phân Tích | Hỗ trợ tải từ: Douyin, TikTok, Xiaohongshu, Kuaishou, Bilibili.",
+    "imgs": 0,
+    "svgs": 0
+  }
+]

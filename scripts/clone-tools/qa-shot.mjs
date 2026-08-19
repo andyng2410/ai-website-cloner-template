@@ -1,0 +1,21 @@
+import { chromium } from 'playwright';
+const URL = process.env.QA_URL || 'http://localhost:3000';
+const REF = process.env.QA_OUT || 'docs/design-references/hoantiensp.com';
+const browser = await chromium.launch({ headless: false, args: ['--no-sandbox'] });
+const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2, locale: 'vi-VN' });
+const page = await ctx.newPage();
+const r = await page.goto(URL, { waitUntil: 'networkidle', timeout: 60000 });
+console.log('status', r.status());
+await page.waitForTimeout(2500); // let Tailwind Play CDN JIT + Alpine + lucide run
+await page.evaluate(async () => { await new Promise(res=>{let y=0;const s=()=>{scrollBy(0,innerHeight);y+=innerHeight;if(y<document.body.scrollHeight+innerHeight)setTimeout(s,150);else res()};s();}); });
+await page.waitForTimeout(800);
+await page.evaluate(() => scrollTo(0,0));
+await page.waitForTimeout(500);
+await page.screenshot({ path: `${REF}/clone-desktop.png`, fullPage: true });
+console.log('saved clone-desktop.png');
+await page.setViewportSize({ width: 390, height: 844 });
+await page.waitForTimeout(800);
+await page.screenshot({ path: `${REF}/clone-mobile.png`, fullPage: true });
+console.log('saved clone-mobile.png');
+await browser.close();
+console.log('QA_DONE');
